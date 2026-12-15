@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "Daniel Tom", email = "d.e.tom89@gmail.com" }
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "BSD-3" }
 keywords = ["spark", "pyspark", "rest", "api", "ingestion", "data-engineering", "etl", "http"]
 classifiers = [
@@ -18,7 +18,6 @@ classifiers = [
   "Topic :: Database",
   "License :: OSI Approved :: BSD License",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
   "Programming Language :: Python :: 3.13",
